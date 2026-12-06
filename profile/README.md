@@ -13,9 +13,9 @@ Stoa ranks the nonfiction that founders, operators, investors and scientists act
 
 We build it in the open.
 
-| | |
+| Repo | What it is |
 | --- | --- |
-| [**stoa**](https://github.com/stoa-reads/stoa) | The whole of stoareads.com: book pages, search, Discover, People, shelves and the Worker that serves them. Plain HTML, CSS and ES modules on Cloudflare, no framework. Clone it and build it in a minute, no key needed. |
+| [**stoa**](https://github.com/stoa-reads/stoa) | The whole of stoareads.com: book pages, search, Discover, People, shelves and the Worker that serves them. Plain HTML, CSS and ES modules on Cloudflare, no framework. Clone it and build it in a couple of minutes, no key needed. |
 | [**stoa-sdk**](https://github.com/stoa-reads/stoa-sdk) | The Stoa developer API, a typed JavaScript client and web components that put your shelf and reading goal on your own site. In preview. [Docs](https://stoa-reads.github.io/stoa-sdk/) |
 
 **How we work**
